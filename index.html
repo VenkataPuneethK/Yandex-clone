@@ -1,39 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Yandex UI Clone</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yandex Clone</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+  <div class="logo">Yandex</div>
+  <div class="profile">
+    ✉️
+    <img src="https://i.pravatar.cc/40" alt="profile">
+  </div>
+</header>
 
-  <div class="container">
+<div class="main">
 
-    <!-- Hidden checkbox -->
-    <input type="checkbox" id="toggle">
-
-    <!-- Logo -->
-    <h1 class="logo">Yandex</h1>
-
-    <!-- Search Bar -->
-    <label for="toggle" class="search-box">
-      <input type="text" placeholder="Search with Yandex AI">
-      <span class="icon">⚙️</span>
-    </label>
-
-    <!-- Icons -->
-    <div class="icons">
-      <div class="item">🖼️<p>Images</p></div>
-      <div class="item">🎥<p>Video</p></div>
-      <div class="item">📍<p>Maps</p></div>
-      <div class="item">🌐<p>Translate</p></div>
-      <div class="item">🌤️<p>Weather</p></div>
-      <div class="item">✉️<p>Mail</p></div>
-      <div class="item">🎮<p>Games</p></div>
-      <div class="item">⬜<p>All</p></div>
-    </div>
-
+  <!-- Apps -->
+  <div class="apps">
+    <div class="app"><img src="https://img.icons8.com/color/96/image.png"><div>Images</div></div>
+    <div class="app"><img src="https://img.icons8.com/color/96/video.png"><div>Video</div></div>
+    <div class="app"><img src="https://img.icons8.com/color/96/marker.png"><div>Maps</div></div>
+    <div class="app"><img src="https://icons8.com/icon/13647/google-translate"><div>Translate</div></div>
+    <div class="app"><img src="https://img.icons8.com/color/96/partly-cloudy-day.png"><div>Weather</div></div>
+    <div class="app"><img src="https://img.icons8.com/color/96/new-post.png"><div>Mail</div></div>
+    <div class="app"><img src="https://img.icons8.com/color/96/controller.png"><div>Games</div></div>
   </div>
 
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Finds everything">
+  </div>
+
+  <!-- Weather Info -->
+  <div class="weather">
+    <div class="temp">
+      <div class="sun"></div>
+      <span>38°</span>
+    </div>
+    <div>Vijayawada</div>
+  </div>
+
+</div>
 </body>
 </html>
