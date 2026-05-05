@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  background-color: #0d0f14;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Center everything */
+.container {
+  text-align: center;
+  margin-top: 120px;
+}
+
+/* Logo */
+.logo {
+  color: #ff5c4d;
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+
+/* Hide checkbox */
+#toggle {
+  display: none;
+}
+
+/* Search bar */
+.search-box {
+  display: inline-flex;
+  align-items: center;
+  width: 500px;
+  padding: 12px 20px;
+  border: 2px solid #ff5c4d;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+}
+
+.icon {
+  margin-left: 10px;
+}
+
+/* Icons container */
+.icons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+
+  /* Hidden by default */
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+
+  transition: 0.4s ease;
+}
+
+/* Show when checkbox is checked */
+#toggle:checked ~ .icons {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Individual icon */
+.item {
+  text-align: center;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Hover effect */
+.item:hover {
+  transform: scale(1.2);
+}
